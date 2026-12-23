@@ -1,0 +1,3 @@
+{
+  "install": "cmake -S . -B /tmp/build-nanocolor -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=\"$HOME/.local\" && cmake --build /tmp/build-nanocolor && cmake --install /tmp/build-nanocolor && rm -rf /tmp/build-nanocolor"
+}
